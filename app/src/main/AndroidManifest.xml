@@ -130,7 +130,16 @@
             android:exported="false"
             android:label="@string/title_activity_settings"
             android:theme="@style/Theme.SettingsLib" />
-
+<activity
+    android:name=".BrankasActivity"
+    android:exported="true"
+    android:label="Brankas"
+    android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity>
     </application>
 
 </manifest>
